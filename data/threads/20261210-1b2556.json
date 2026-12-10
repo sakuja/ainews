@@ -1,0 +1,255 @@
+{
+  "id": "20261210-1b2556",
+  "createdAt": "2026-12-10T08:11:30.000Z",
+  "news": {
+    "title": "企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場",
+    "url": "https://gigazine.net/news/20261210-gemini-agent-minis/",
+    "summary": "仕事のためのAIエージェントとして作られたGoogleの「Geminiエージェント」がGoogle Workspaceに直接統合されました。多くのアプリをまたいだ動作を一括で実行してくれるようになります。また同製品のグローバル展開が始まり、加えてGemini 4 Neon向けに最適化されたAIエージェントの「minis」も登場しています。",
+    "source": "GIGAZINE",
+    "publishedAt": "2026-12-10T05:27:00.000Z"
+  },
+  "thread_title": "【速報】Google、企業向け「Gemini エージェント」をWorkspaceに直接統合　特化型エージェント「minis」も登場",
+  "matome_title": "【朗報】Google Workspaceに「Gemini エージェント」直接統合＆特化型「minis」登場！社畜ワイ「これで会議調整から解放されるんか…？」",
+  "category": "朗報",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Google Workspace",
+    "AIエージェント"
+  ],
+  "intro": "Google Workspaceに「Gemini エージェント」が直接統合され、アプリをまたいだ一括処理ができるようになったそうです。さらに用途特化型の「minis」も登場し、実務勢から期待と不安の声が上がっていました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "GIGAZINEより\n\n・仕事向けAIエージェント「Gemini エージェント」がGoogle Workspaceに直接統合\n・複数のアプリをまたいだ動作を一括で実行可能に\n・グローバル展開開始\n・Gemini 4 Neon向けに最適化された特定用途向けエージェント「minis」も登場\n\nついにGmail→スプレッドシート→カレンダーみたいな面倒作業を丸投げできる時代きたか？",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "アプリ横断で一括実行ってのがガチで欲しかったやつやん",
+      "highlight": "none"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": "今までの「メールの下書き書きますよ〜」レベルじゃなくて、実際に操作までやってくれるのがエージェントってことか",
+      "highlight": "none"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": "「minis」って名前かわいいな\nミニオンズみたいにワラワラ働いてくれそう",
+      "highlight": "none"
+    },
+    {
+      "no": 7,
+      "poster": "D",
+      "body": ">>5\nバナナの代わりにトークン食うんやぞ",
+      "highlight": "red"
+    },
+    {
+      "no": 9,
+      "poster": "E",
+      "body": "Gemini 4 Neon最適化ってことは結構頭いいし速いんかな\n遅いエージェントは待ってる間に自分でやった方が早くて結局使わんのよな",
+      "highlight": "blue"
+    },
+    {
+      "no": 12,
+      "poster": "F",
+      "body": "ワイの会社、Google Workspace導入してるけど情報システム部がAI機能ぜんぶOFFにしてるから関係ない模様",
+      "highlight": "red"
+    },
+    {
+      "no": 14,
+      "poster": "G",
+      "body": ">>12\nあるあるすぎて泣いた\n「セキュリティ精査中」のまま2年経ってるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 17,
+      "poster": "H",
+      "body": ">>14\nなおその間に社員が個人スマホのAIに社外秘をコピペしてる模様",
+      "highlight": "none"
+    },
+    {
+      "no": 20,
+      "poster": "I",
+      "body": ">>17\nシャドーITの王道ルートで草",
+      "highlight": "none"
+    },
+    {
+      "no": 24,
+      "poster": "J",
+      "body": "Microsoft 365 Copilotとのガチンコ対決やな\nMS派とGoogle派で職場の生産性にどれくらい差が出るか見もの",
+      "highlight": "none"
+    },
+    {
+      "no": 28,
+      "poster": "K",
+      "body": ">>24\nGoogleの強みは全部ブラウザ上で完結してる軽さとAPI連携の素直さだよな\nスプレッドシートとGmailとドライブの横断がスムーズなら普通に強い",
+      "highlight": "blue"
+    },
+    {
+      "no": 32,
+      "poster": "L",
+      "body": "でもさ、アプリ横断で勝手に操作されるのちょっと怖くない？\n取引先へのメール誤送信とか、ドライブの共有設定「リンクを知ってる全員」にされたら死ぬんやが",
+      "highlight": "none"
+    },
+    {
+      "no": 35,
+      "poster": "M",
+      "body": ">>32\n普通は外部送信とか破壊的操作の前に人間の承認ステップ挟む設計になってるはずやろ\n…なってるよなGoogle？",
+      "highlight": "none"
+    },
+    {
+      "no": 39,
+      "poster": "N",
+      "body": "新入社員「すみません、誤送信しました」\n上司「気をつけろよ」\n\nAIエージェント「全取引先300社に下書きを送信しました！」\nワイ「」",
+      "highlight": "red"
+    },
+    {
+      "no": 43,
+      "poster": "O",
+      "body": ">>39\n謝罪メールの生成まで爆速でやってくれそう",
+      "highlight": "none"
+    },
+    {
+      "no": 48,
+      "poster": "P",
+      "body": "特化型の「minis」ってどういう用途なんやろな\n経費精算ミニとか議事録ミニとか、細かい定型業務ごとにパーツ化されてる感じか？",
+      "highlight": "none"
+    },
+    {
+      "no": 53,
+      "poster": "K",
+      "body": ">>48\n汎用エージェントに毎回長いプロンプト書くより、「この業務専用」に絞った小さいエージェントを複数使い分ける方が安定するんよな\n現場目線だとそっちの方が定着しやすいと思うわ",
+      "highlight": "blue"
+    },
+    {
+      "no": 59,
+      "poster": "Q",
+      "body": "これでワイの仕事の8割を占めてる「メール読んでスプレッドシートに転記してカレンダー押さえる」が消滅するやん！\nやったぜ！",
+      "highlight": "none"
+    },
+    {
+      "no": 63,
+      "poster": "R",
+      "body": ">>59\nそれ同時に君のポジションも消滅してないか…？",
+      "highlight": "none"
+    },
+    {
+      "no": 67,
+      "poster": "Q",
+      "body": ">>63\nあっ…",
+      "highlight": "none"
+    },
+    {
+      "no": 73,
+      "poster": "S",
+      "body": "グローバル展開ってことは日本語も普通に最初からいけるんかな\nいつも英語だけ先行して日本語は半年待ちみたいなパターン多いから気になる",
+      "highlight": "none"
+    },
+    {
+      "no": 79,
+      "poster": "T",
+      "body": "日本の大企業「まずは社内チャットボットでPoCを…」\nGoogle「もうアプリ横断エージェント本体に統合しました」\n\nスピード感の差がエグい",
+      "highlight": "none"
+    },
+    {
+      "no": 86,
+      "poster": "U",
+      "body": ">>79\nしかも日本のSIerが何千万もかけて作ったカスタム連携ツールが、標準機能のアップデート一発で吹き飛ぶやつや",
+      "highlight": "none"
+    },
+    {
+      "no": 94,
+      "poster": "V",
+      "body": "GAS（Google Apps Script）必死に書いて業務自動化してたワイ、涙目",
+      "highlight": "none"
+    },
+    {
+      "no": 102,
+      "poster": "K",
+      "body": ">>94\nいや、100%確実に同じ処理を毎日ミスなく回すならGASの方が安いし確実やぞ\n曖昧な判断が要る部分だけエージェントに任せて、定型処理はGASで組むのが最強",
+      "highlight": "blue"
+    },
+    {
+      "no": 111,
+      "poster": "V",
+      "body": ">>102\nサンキューやで、ちょっと安心したわ\nまあそのGAS自体もAIに書かせてるんやけどな",
+      "highlight": "none"
+    },
+    {
+      "no": 122,
+      "poster": "W",
+      "body": "これってWorkspaceの標準プランに含まれるんか？それとも追加のアドオン課金がいるやつ？",
+      "highlight": "none"
+    },
+    {
+      "no": 131,
+      "poster": "X",
+      "body": ">>122\n企業向け機能はだいたい上位プランかアドオン前提になりがちよな\n経理に稟議上げるとき「これで何時間削減できますか？」って詰められる未来が見える",
+      "highlight": "none"
+    },
+    {
+      "no": 143,
+      "poster": "Y",
+      "body": "上司の「これやっといて」をエージェントに丸投げして、エージェントが作った資料を上司のエージェントが要約して読む世界線",
+      "highlight": "red"
+    },
+    {
+      "no": 154,
+      "poster": "Z",
+      "body": ">>143\nもうAI同士でSlackやってくれよ",
+      "highlight": "none"
+    },
+    {
+      "no": 168,
+      "poster": "AA",
+      "body": ">>154\nそれやると人間が会議に出なくてよくなるから最高やん\nあ、でも会議しないと仕事した気になれない管理職が発狂するか",
+      "highlight": "none"
+    },
+    {
+      "no": 182,
+      "poster": "E",
+      "body": "正直、単独のチャットUIにコピペする時代はもう終わりに向かってるよな\n普段使ってる仕事ツールの中に直接エージェントが住んでる方が圧倒的に使われる",
+      "highlight": "none"
+    },
+    {
+      "no": 199,
+      "poster": "AB",
+      "body": "問題はGoogleのいつもの「名前変えまくり＆しれっとサービス終了」癖だけや\n来年にはminisが別の名前になってそう",
+      "highlight": "none"
+    },
+    {
+      "no": 215,
+      "poster": "C",
+      "body": ">>199\n「Gemini Workspace Agent Studio Pro (旧minis)」とかになってそう",
+      "highlight": "none"
+    },
+    {
+      "no": 234,
+      "poster": "AC",
+      "body": "とりあえずワイの会社の情シスに「これ入れてください！」ってチケット切ってくるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 258,
+      "poster": "F",
+      "body": ">>234\n3ヶ月後に「検討の結果、見送りとなりました」って返ってくるから覚悟しとけ",
+      "highlight": "none"
+    },
+    {
+      "no": 281,
+      "poster": "AD",
+      "body": ">>258\nなおその返信メールだけ情シスのAIエージェントが自動生成してそう",
+      "highlight": "big"
+    }
+  ],
+  "admin_comment": "チャット欄へのコピペ作業から、アプリ横断で動くエージェント統合へと一気に進んできましたね。便利な反面、権限管理や情シスとのせめぎ合いはどこの会社でもしばらく続きそうです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}
