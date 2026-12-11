@@ -1,0 +1,243 @@
+{
+  "id": "20261211-4d3a85",
+  "createdAt": "2026-12-11T12:42:00.000Z",
+  "news": {
+    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+    "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+    "source": "ITmedia AI＋",
+    "publishedAt": "2026-12-11T09:00:00.000Z"
+  },
+  "thread_title": "【議論】もう「AI＝新入社員」の企業も――Google「Geminiエージェント」日本含め提供開始、Entra ID連携などガバナンス強化",
+  "matome_title": "【悲報】企業「もうAI＝新入社員として扱います」Geminiエージェント日本提供開始＆Entra ID連携 → 社畜民「ワイのメンター業、ついに相手がAIに…」",
+  "category": "議論",
+  "tags": [
+    "Google Cloud",
+    "Geminiエージェント",
+    "Entra ID",
+    "働き方"
+  ],
+  "intro": "Google Cloudの「Geminiエージェント」が日本を含めて提供開始され、Entra ID連携など企業向けガバナンスも強化されたそうです。「AI＝新入社員」というパワーワードに職場のリアルな本音が集まっていました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "ITmedia AI＋（＠IT）より\n\n・Google Cloudが「Geminiエージェント」を日本含むグローバルで提供開始\n・「Gemini 4 Neon」への最適化や特化型AI「minis」を搭載\n・Microsoft Entra ID連携などのガバナンス機能を強化\n・すでに「AI＝新入社員」と位置づける企業もあるとのこと\n\nGoogleなのにMicrosoft Entra ID連携を推してくるの本気度エグいな",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "GoogleがEntra ID連携をちゃんと押さえてくるの、日本の大企業事情わかりすぎてて草",
+      "highlight": "blue"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": ">>2\n日本の大企業、認証基盤はほぼEntra ID（旧Azure AD）やからな\nそこ対応しないと情シスが絶対首を縦に振らん",
+      "highlight": "none"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": "「AI＝新入社員」って言い回し、めちゃくちゃリアルになってきたな\nじゃあ新卒採用どうなるんや…",
+      "highlight": "red"
+    },
+    {
+      "no": 8,
+      "poster": "D",
+      "body": ">>5\nAIは深夜でも文句言わず働いて退職代行も使わんからな\nその代わり「育って将来の課長・部長になる」わけじゃないから、中堅が枯渇する未来が見える",
+      "highlight": "blue"
+    },
+    {
+      "no": 11,
+      "poster": "E",
+      "body": ">>8\n10年後に「AIに指示出せるシニア人材が絶滅しました」って慌てる日本企業の姿が目に浮かぶわ",
+      "highlight": "none"
+    },
+    {
+      "no": 14,
+      "poster": "F",
+      "body": "「AI＝新入社員」って言うなら、ID発行して権限絞って監査ログ取るのってまさに新入社員のオンボーディングと同じやな\nEntra ID連携がガバナンス強化ってのは理にかなってるわ",
+      "highlight": "blue"
+    },
+    {
+      "no": 18,
+      "poster": "G",
+      "body": ">>14\nなるほど、「AIに社員アカウントと最小権限を割り当てて管理する」って発想か\n野良エージェントが暴走しないようにするにはそれしかないよな",
+      "highlight": "none"
+    },
+    {
+      "no": 22,
+      "poster": "H",
+      "body": "上司「新人のGeminiくんにこの資料まとめさせといて」\nワイ「わかりました（プロンプト書いて出力チェックして全部手直しする）」\n\nこれワイがAIの下請けになってないか？",
+      "highlight": "red"
+    },
+    {
+      "no": 25,
+      "poster": "I",
+      "body": ">>22\n人間相手の新人教育と全く同じ現象で草",
+      "highlight": "none"
+    },
+    {
+      "no": 29,
+      "poster": "J",
+      "body": ">>25\n人間の新人は3ヶ月経つと「この会社向いてないんで辞めます」って言ってくるけど、AIはモデル更新で勝手に賢くなるからなあ",
+      "highlight": "none"
+    },
+    {
+      "no": 34,
+      "poster": "K",
+      "body": "日本含め提供開始ってことは最初から日本語対応バッチリなんやな\n最近のGoogleは日本の企業向け展開かなり早くなった気がする",
+      "highlight": "none"
+    },
+    {
+      "no": 38,
+      "poster": "L",
+      "body": "特化型AI「minis」って、経理担当ミニ・法務チェックミニみたいに部署ごとに新入社員を量産するイメージなんか？",
+      "highlight": "none"
+    },
+    {
+      "no": 42,
+      "poster": "M",
+      "body": ">>38\n「うちは全部で社員50人＋minis 200体です」みたいな会社紹介が当たり前になる時代きそう",
+      "highlight": "none"
+    },
+    {
+      "no": 47,
+      "poster": "N",
+      "body": "でもさ、AIに仕事任せまくった結果、何かミスが起きたとき誰が責任取るんや？",
+      "highlight": "none"
+    },
+    {
+      "no": 52,
+      "poster": "O",
+      "body": ">>47\nそらAIに指示を出して最終承認ボタンを押した人間（ワイら）やろ\n「AIが勝手にやりました」は取引先には通じん",
+      "highlight": "blue"
+    },
+    {
+      "no": 58,
+      "poster": "P",
+      "body": ">>52\nつまり人間の仕事は「責任を取る係」と「謝罪する係」に集約されていくんやな…",
+      "highlight": "red"
+    },
+    {
+      "no": 63,
+      "poster": "Q",
+      "body": ">>58\n江戸時代の代官かな？",
+      "highlight": "none"
+    },
+    {
+      "no": 70,
+      "poster": "R",
+      "body": "ワイの会社、まず社内ドキュメントが全部個人のデスクトップとExcel方眼紙に散らばってるから、AI新入社員を入れても何も参照できずに立ち尽くすと思うわ",
+      "highlight": "none"
+    },
+    {
+      "no": 76,
+      "poster": "S",
+      "body": ">>70\nほんこれ\n結局AIエージェントを活かせる会社って、元から権限管理とドキュメント整備がちゃんとできてる会社だけなんよな",
+      "highlight": "none"
+    },
+    {
+      "no": 84,
+      "poster": "T",
+      "body": ">>76\nAI導入しようとして初めて「うちの社内規定、誰も最新版を知らない」って気づくやつあるあるすぎる",
+      "highlight": "none"
+    },
+    {
+      "no": 93,
+      "poster": "U",
+      "body": "Gemini 4 Neon最適化ってことは推論も結構深いところまでやってくれるんか？\n単なる要約ボットじゃなくて複雑な手順組めるならガチで業務変わりそう",
+      "highlight": "none"
+    },
+    {
+      "no": 102,
+      "poster": "V",
+      "body": "Microsoft 365 Copilot入れてる企業でも、Entra IDでそのまま繋げるなら「両方試してみようか」ってなりやすいな\nGoogleの営業戦略うまいわ",
+      "highlight": "none"
+    },
+    {
+      "no": 114,
+      "poster": "W",
+      "body": "そのうち「AI新入社員の歓迎会」とかやりだす会社出てきそうで怖い",
+      "highlight": "none"
+    },
+    {
+      "no": 124,
+      "poster": "X",
+      "body": ">>114\n飲み会費かからんし幹事の調整もAIがやってくれるぞ",
+      "highlight": "none"
+    },
+    {
+      "no": 136,
+      "poster": "Y",
+      "body": "逆にワイが新卒だったら、AIエージェント使い倒して入社1年目から中堅3人分のアウトプット出して無双できそうやけどな",
+      "highlight": "none"
+    },
+    {
+      "no": 148,
+      "poster": "Z",
+      "body": ">>136\nそれはガチである\n「AIに仕事を奪われる新人」と「AIを部下にして爆速で伸びる新人」で初年度からとんでもない差がつきそう",
+      "highlight": "blue"
+    },
+    {
+      "no": 163,
+      "poster": "AA",
+      "body": "管理職ワイ、すでに部下よりAIの方がレス早くて的確で心が揺らいでいる",
+      "highlight": "none"
+    },
+    {
+      "no": 179,
+      "poster": "AB",
+      "body": ">>163\n部下「すでに上司よりAIの方が指示が明確で理不尽じゃない」",
+      "highlight": "red"
+    },
+    {
+      "no": 195,
+      "poster": "AA",
+      "body": ">>179\nやめてクレメンス…",
+      "highlight": "none"
+    },
+    {
+      "no": 216,
+      "poster": "AC",
+      "body": "ガバナンス機能が強化されたってのが一番デカいよな\n「便利だけど怖いから禁止」の時代から「権限管理して正規採用」のフェーズに入った感あるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 227,
+      "poster": "AE",
+      "body": ">>216\nちゃんとログが残るなら監査対応も楽になるしな\n日本企業は「誰がいつ何をしたか追えるか」が一番大事やから",
+      "highlight": "none"
+    },
+    {
+      "no": 233,
+      "poster": "AF",
+      "body": "そのうち就業規則に「AIエージェントの服務規律」みたいな章が追加されそうやな",
+      "highlight": "none"
+    },
+    {
+      "no": 239,
+      "poster": "AD",
+      "body": "じゃあワイの給料もAI部下のマネジメント手当で上がりますよね！？",
+      "highlight": "none"
+    },
+    {
+      "no": 264,
+      "poster": "H",
+      "body": ">>239\n会社「AIのライセンス料がかさむので据え置きです」",
+      "highlight": "none"
+    },
+    {
+      "no": 291,
+      "poster": "C",
+      "body": ">>264\nAI新入社員の給与（月額課金）の方がワイの昇給額より高くて泣いた",
+      "highlight": "big"
+    }
+  ],
+  "admin_comment": "Entra ID連携によるガバナンス強化で、いよいよAIエージェントを「IDと権限を持つ新入社員」として迎える現実味が増してきましたね。使いこなす側と管理する側、どちらのスキルも急ピッチで求められそうです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}

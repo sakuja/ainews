@@ -1,0 +1,237 @@
+{
+  "id": "20261211-d9c6cc",
+  "createdAt": "2026-12-11T12:41:30.000Z",
+  "news": {
+    "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+    "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+    "summary": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。",
+    "source": "GIGAZINE",
+    "publishedAt": "2026-12-11T09:37:00.000Z"
+  },
+  "thread_title": "【朗報】Zyphra、小型かつ高性能なエージェント対応モデル「ZAYA1.5-8B-Diffusion」を公開",
+  "matome_title": "【朗報】8BサイズのDiffusion型エージェントモデル「ZAYA1.5-8B-Diffusion」登場！ローカルLLM勢「ついにテキスト拡散モデルの時代きたか！？」",
+  "category": "朗報",
+  "tags": [
+    "Zyphra",
+    "ローカルLLM",
+    "Diffusion",
+    "AIエージェント"
+  ],
+  "intro": "米AI企業のZyphraが、8Bサイズの小型かつ高性能なエージェント対応モデル「ZAYA1.5-8B-Diffusion」を公開したそうです。テキスト生成に拡散（Diffusion）アーキテクチャを使う新世代モデルの登場に、ローカルLLM好きが盛り上がっていました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "GIGAZINEより\n\n・米AI企業Zyphraが小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」を公開\n\n8Bで「Diffusion」しかもエージェント対応とか属性盛りすぎやろ！\nローカル勢これどうなん？",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "8Bなら一般のコンシューマーGPUでも余裕で動くサイズやん！",
+      "highlight": "none"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": "Diffusionって画像生成のやつちゃうんか？テキストモデルでも使うんやな最近",
+      "highlight": "none"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": ">>3\n従来のLLMは左から1トークンずつ順番に吐き出す（自己回帰型）けど、Diffusion型は文章全体をノイズから並列で一気に整えていく方式やな\nうまくハマると推論が爆速になるのが強み",
+      "highlight": "blue"
+    },
+    {
+      "no": 7,
+      "poster": "D",
+      "body": ">>5\n並列でドバッと出てくるなら、エージェントみたいに何度もツール呼び出しやコード生成を繰り返す用途と相性良さそうやな",
+      "highlight": "none"
+    },
+    {
+      "no": 10,
+      "poster": "E",
+      "body": "Zyphraって前からZambaとかハイブリッド系（Mamba＋Transformer）やってた変態技術集団やろ？\n相変わらずTransformer一辺倒じゃない攻め方してて好きやわ",
+      "highlight": "red"
+    },
+    {
+      "no": 13,
+      "poster": "F",
+      "body": ">>10\nこういう非Transformer系の研究をちゃんとオープンに公開してくれる企業ほんまありがたいよな",
+      "highlight": "none"
+    },
+    {
+      "no": 16,
+      "poster": "G",
+      "body": "でも8Bクラスで「エージェント対応」ってマジで実用になるんか？\n小型モデルってJSONのカッコ閉じ忘れたり同じツール無限ループしがちやん",
+      "highlight": "none"
+    },
+    {
+      "no": 19,
+      "poster": "H",
+      "body": ">>16\nそこが一番の注目ポイントやな\n構造化出力やツール呼び出しって全体整合性が大事だから、並列生成するDiffusionと案外相性いい可能性もある",
+      "highlight": "blue"
+    },
+    {
+      "no": 23,
+      "poster": "I",
+      "body": "日本語性能はどうなんやろ\n8Bモデルは英語ベンチ最強でも日本語にした瞬間カタコトになるやつ多いから油断できん",
+      "highlight": "none"
+    },
+    {
+      "no": 27,
+      "poster": "J",
+      "body": ">>23\nそれな\nでもツール呼び出しとかコード補完用途なら英語ベースでも十分使い道あるで",
+      "highlight": "none"
+    },
+    {
+      "no": 31,
+      "poster": "K",
+      "body": "GGUF変換してllama.cppやOllamaでサクッと動かせるんか？\n独自アーキテクチャだと対応待ちで数ヶ月放置される悲劇あるからそこが心配",
+      "highlight": "none"
+    },
+    {
+      "no": 35,
+      "poster": "C",
+      "body": ">>31\nDiffusion系は推論ループ自体が通常の自己回帰デコードと違うから、推論エンジン側の対応がカギになるな\n専用ランタイムかvLLMあたりのサポートがすぐ来れば一気に普及しそう",
+      "highlight": "none"
+    },
+    {
+      "no": 40,
+      "poster": "L",
+      "body": "クラウドAPIの課金にビビりながらエージェント回してるワイにとって、手元のPCで無料でガンガン回せる8Bエージェントは夢のまた夢なんや",
+      "highlight": "red"
+    },
+    {
+      "no": 44,
+      "poster": "M",
+      "body": ">>40\nわかる\n無限ループしても電気代数円で済む安心感はデカすぎる",
+      "highlight": "none"
+    },
+    {
+      "no": 49,
+      "poster": "N",
+      "body": ">>44\nなお部屋の温度が3度上がる模様",
+      "highlight": "none"
+    },
+    {
+      "no": 54,
+      "poster": "O",
+      "body": ">>49\n12月やし暖房費が浮いて一石二鳥やんけ",
+      "highlight": "none"
+    },
+    {
+      "no": 60,
+      "poster": "P",
+      "body": "最近「超巨大モデルで全部殴る」流れと「小型特化モデルを爆速で回す」流れの二極化がはっきりしてきたな",
+      "highlight": "blue"
+    },
+    {
+      "no": 66,
+      "poster": "Q",
+      "body": ">>60\n司令塔（プランナー）だけ上位のクラウドモデルにして、下働きのサブエージェントをこういう8Bローカルモデルに任せるハイブリッド構成が最強になりそう",
+      "highlight": "none"
+    },
+    {
+      "no": 73,
+      "poster": "R",
+      "body": ">>66\nそれ現実的やな\nファイル検索とか定型編集に毎回フロンティアモデル呼ぶのコスパ悪すぎるし",
+      "highlight": "none"
+    },
+    {
+      "no": 81,
+      "poster": "S",
+      "body": "「ZAYA1.5-8B-Diffusion」って名前、なんかガンダムの量産機っぽくてカッコいい",
+      "highlight": "none"
+    },
+    {
+      "no": 88,
+      "poster": "T",
+      "body": ">>81\nザヤってちょっとザクっぽい響きあるしな",
+      "highlight": "none"
+    },
+    {
+      "no": 96,
+      "poster": "U",
+      "body": "VRAM何GBあれば快適なんやろ\n8Bなら量子化込みで6〜8GB、フルでも16GBくらいで収まる計算か？",
+      "highlight": "none"
+    },
+    {
+      "no": 105,
+      "poster": "V",
+      "body": ">>96\n量子化の効き具合もDiffusionだと従来のLLMと癖が違うことがあるから、実測レポ待ちやな",
+      "highlight": "none"
+    },
+    {
+      "no": 116,
+      "poster": "W",
+      "body": "ベンチマークの数字だけはみんな盛ってくる時代だから、実際にコーディングエージェントに組み込んでみた人の感想を待ちたい",
+      "highlight": "none"
+    },
+    {
+      "no": 128,
+      "poster": "X",
+      "body": ">>116\nほんそれ\nベンチで勝って実務で負ける小型モデルを今年だけで10個は見たわ",
+      "highlight": "none"
+    },
+    {
+      "no": 141,
+      "poster": "Y",
+      "body": "でもDiffusionテキストモデルの進化スピードほんま早いな\n去年までは「実験段階のおもちゃ」扱いだったのに、もうエージェント対応の8Bが出てくるんか",
+      "highlight": "none"
+    },
+    {
+      "no": 156,
+      "poster": "Z",
+      "body": ">>141\n文字が左から順じゃなくて画面全体でジワッと浮かび上がってくるの、初めて見るとSF感あってテンション上がるよな",
+      "highlight": "none"
+    },
+    {
+      "no": 172,
+      "poster": "AA",
+      "body": "これでスマホやノートPC単体でローカルエージェントがサクサク動く未来がまた一歩近づいたな",
+      "highlight": "none"
+    },
+    {
+      "no": 190,
+      "poster": "AB",
+      "body": "ワイの6年前のグラボ（VRAM 8GB）「まだ…戦えるのか…？」",
+      "highlight": "red"
+    },
+    {
+      "no": 211,
+      "poster": "A",
+      "body": ">>190\n休ませてやれと言いたいが8Bならマジでまだ現役張れるの草",
+      "highlight": "none"
+    },
+    {
+      "no": 234,
+      "poster": "AC",
+      "body": "とりあえず週末にローカル環境で試して、またSSDの空き容量が消える未来が見える",
+      "highlight": "none"
+    },
+    {
+      "no": 259,
+      "poster": "AD",
+      "body": ">>234\nローカルLLM趣味やってると「モデルを落とすのが目的で、落とした後は一度しか話さない」現象起きるのワイだけか？",
+      "highlight": "none"
+    },
+    {
+      "no": 282,
+      "poster": "L",
+      "body": ">>259\n積みゲーならぬ積みモデルやぞ",
+      "highlight": "none"
+    },
+    {
+      "no": 307,
+      "poster": "AC",
+      "body": ">>282\n「こんにちは」「Pythonでフィボナッチ書いて」だけ試して満足して次のモデル落としてるわ草",
+      "highlight": "big"
+    }
+  ],
+  "admin_comment": "8BクラスでDiffusion型かつエージェント対応とは、ローカルLLM界隈にとってはかなりワクワクするニュースですね。推論速度と実務精度のバランスがどこまで仕上がっているか、検証レポートが楽しみです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}
