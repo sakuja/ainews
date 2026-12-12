@@ -1,0 +1,237 @@
+{
+  "id": "20261212-ac8708",
+  "createdAt": "2026-12-12T14:11:30.000Z",
+  "news": {
+    "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+    "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+    "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。",
+    "source": "GIGAZINE",
+    "publishedAt": "2026-12-12T07:15:00.000Z"
+  },
+  "thread_title": "【速報】OpenAI、「GPT-6.3 Astra」をリリース　サブスク利用枠が3倍＆アルトマンCEO「完全復活」「前バージョンのことは勘弁して」",
+  "matome_title": "【速報】OpenAI「GPT-6.3 Astra」リリース＆サブスク枠3倍！アルトマンCEO「完全復活、6.2のことは勘弁して」→ スレ民「自覚あって草」",
+  "category": "速報",
+  "tags": [
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "サム・アルトマン",
+    "LLM"
+  ],
+  "intro": "OpenAIが新型モデル「GPT-6.3 Astra」をリリースし、サブスク利用枠を一気に3倍へ拡大したそうです。アルトマンCEOの「前バージョンのことは勘弁して」という正直すぎるコメントに板全体が盛り上がっていました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "GIGAZINEより\n\n・OpenAIが日本時間2026年12月12日に高性能AI「GPT-6.3 Astra」をリリース\n・前バージョン「GPT-6.2 Astra」から性能が大きく向上\n・サブスク利用枠が3倍に拡大\n・サム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント\n\nCEO本人が前バージョン黒歴史扱いしてて草",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "「前バージョンのことは勘弁して」は正直すぎて好き",
+      "highlight": "red"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": "サブスク利用枠3倍が一番デカいやんけ！\nここ最近すぐリミット引っかかってたからマジで助かる",
+      "highlight": "blue"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": "Gemini 4 NeonやらClaudeやらに押されてたから本気出してきたなOpenAI",
+      "highlight": "none"
+    },
+    {
+      "no": 7,
+      "poster": "D",
+      "body": ">>5\n競争が激しいおかげでユーザーは利用枠3倍の恩恵受けられるんやから最高や\nもっとバチバチに殴り合ってくれ",
+      "highlight": "red"
+    },
+    {
+      "no": 10,
+      "poster": "E",
+      "body": "6.2 Astraがどんだけ評判悪かったかCEOが一番わかってて草",
+      "highlight": "none"
+    },
+    {
+      "no": 13,
+      "poster": "F",
+      "body": ">>10\n「あれはノーカンで！」って言えるトップのノリは嫌いじゃないわ\n変に言い訳するより潔い",
+      "highlight": "none"
+    },
+    {
+      "no": 16,
+      "poster": "G",
+      "body": "12月の土曜日（日本時間）にドカンと出してくるの、年末商戦というか年内に覇権取り返したい気合を感じるな",
+      "highlight": "none"
+    },
+    {
+      "no": 19,
+      "poster": "H",
+      "body": "もうGPT-6.3まで来てるのに、ワイの会社の研修資料まだGPT-4のスクショ使ってて泣ける",
+      "highlight": "none"
+    },
+    {
+      "no": 22,
+      "poster": "I",
+      "body": ">>19\nうちの会社なんか「ChatGPT-3.5は2021年までの情報しか知りません」って書いてあるぞ",
+      "highlight": "none"
+    },
+    {
+      "no": 26,
+      "poster": "J",
+      "body": "で、実際に6.3 Astra触ったニキおる？\nコーディングと日本語の自然さはどうなん？",
+      "highlight": "none"
+    },
+    {
+      "no": 30,
+      "poster": "K",
+      "body": ">>26\nまだリリース直後やから週末かけてガッツリ検証されるやろな\nOpenAIは初日のベンチ最高でも実戦投入すると癖が見えてくることあるから冷静に見たい",
+      "highlight": "blue"
+    },
+    {
+      "no": 35,
+      "poster": "L",
+      "body": "利用枠3倍ってことは、推論コスト自体もめちゃくちゃ最適化できたってことか？\nそれとも赤字覚悟のユーザー引き留めキャンペーンか",
+      "highlight": "none"
+    },
+    {
+      "no": 39,
+      "poster": "M",
+      "body": ">>35\n両方ありそうやな\n解約ラッシュ止めるには「枠3倍」が一番わかりやすいフックやし",
+      "highlight": "none"
+    },
+    {
+      "no": 44,
+      "poster": "N",
+      "body": "ワイ、昨日ちょうどChatGPTのサブスク解約したばっかりなんやが…",
+      "highlight": "red"
+    },
+    {
+      "no": 48,
+      "poster": "O",
+      "body": ">>44\nタイミング悪すぎて草\nおかえりボタン押してこい",
+      "highlight": "none"
+    },
+    {
+      "no": 53,
+      "poster": "P",
+      "body": "AIサブスク戦国時代すぎて毎月「今月はGemini」「来月はClaude」「やっぱりOpenAI」って渡り鳥になってるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 58,
+      "poster": "Q",
+      "body": ">>53\n携帯キャリアのMNP乞食みたいな動き方してて草\nまあ1ヶ月単位で乗り換えられるのがサブスクのいいとこやしな",
+      "highlight": "none"
+    },
+    {
+      "no": 64,
+      "poster": "R",
+      "body": "「完全復活」って言い方、自分で一回落ちてたこと認めてるみたいでちょっと面白い",
+      "highlight": "none"
+    },
+    {
+      "no": 70,
+      "poster": "S",
+      "body": ">>64\n実際ここ最近の話題、GoogleとAnthropicにだいぶ持っていかれてたからな\n「we are so back」の日本語訳が「完全復活」やろたぶん",
+      "highlight": "blue"
+    },
+    {
+      "no": 77,
+      "poster": "T",
+      "body": ">>70\nアルトマン構文の定番「we are so back」やなｗ",
+      "highlight": "none"
+    },
+    {
+      "no": 85,
+      "poster": "U",
+      "body": "それにしてもモデル名に「Astra」ってついてるのカッコいいよな\n昔みたいに数字とoとminiとpreviewが混ざる地獄よりはずっとマシ",
+      "highlight": "none"
+    },
+    {
+      "no": 93,
+      "poster": "V",
+      "body": ">>85\nなお半年後に「GPT-6.3 Astra mini high thinking preview」とか出てきそうな予感",
+      "highlight": "none"
+    },
+    {
+      "no": 103,
+      "poster": "W",
+      "body": "OpenAIが枠3倍にしたら、GoogleもAnthropicも対抗して枠増やすか値下げする流れくるか！？",
+      "highlight": "none"
+    },
+    {
+      "no": 113,
+      "poster": "D",
+      "body": ">>103\nそれ期待してる\n特にAnthropicの利用枠もう少し増えてくれたら泣いて喜ぶわ",
+      "highlight": "none"
+    },
+    {
+      "no": 125,
+      "poster": "X",
+      "body": "性能が大きく向上って書いてあるけど、6.2からの伸び幅がデカいのか、他社トップモデルを明確に超えてきたのかが勝負やな",
+      "highlight": "blue"
+    },
+    {
+      "no": 138,
+      "poster": "Y",
+      "body": "毎週末のように「〇〇が完全復活！」「△△が覇権奪還！」ってニュース出てきて、もうAI業界の1ヶ月が人間界の1年くらいに感じる",
+      "highlight": "none"
+    },
+    {
+      "no": 152,
+      "poster": "Z",
+      "body": ">>138\nAIニュースまとめサイトの管理人が休む暇なくて大変そうやな",
+      "highlight": "none"
+    },
+    {
+      "no": 168,
+      "poster": "AA",
+      "body": "結局全部契約してるブルジョワ勢が最強なんよな\n月額合計するとスマホ代より高くなるけど",
+      "highlight": "none"
+    },
+    {
+      "no": 186,
+      "poster": "AB",
+      "body": ">>168\nAI課金だけで毎月2万超えてるワイ、外食減らしてトークン買ってる",
+      "highlight": "none"
+    },
+    {
+      "no": 206,
+      "poster": "AC",
+      "body": ">>186\n令和のソシャゲ廃課金やんけ（でも生産性は上がる）",
+      "highlight": "none"
+    },
+    {
+      "no": 229,
+      "poster": "AD",
+      "body": "よし、週末のタスク全部6.3 Astraに投げて「完全復活」が本当か試したるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 254,
+      "poster": "A",
+      "body": ">>229\n枠3倍やし遠慮なくぶん回せるのええな",
+      "highlight": "none"
+    },
+    {
+      "no": 281,
+      "poster": "E",
+      "body": "これでまた1ヶ月後にGPT-6.4出て「6.3のことは勘弁して」って言わなければ本物やな",
+      "highlight": "none"
+    },
+    {
+      "no": 309,
+      "poster": "F",
+      "body": ">>281\nAI業界のスピード的に割とありそうで草",
+      "highlight": "big"
+    }
+  ],
+  "admin_comment": "性能向上だけでなくサブスク利用枠3倍はユーザーにとって嬉しいサプライズですね。トップ自らが前バージョンをネタにする軽快さも含め、年末のAI覇権争いがさらに熱くなりそうです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}
