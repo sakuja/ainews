@@ -1,0 +1,237 @@
+{
+  "id": "20261214-89e3c0",
+  "createdAt": "2026-12-14T12:32:00.000Z",
+  "news": {
+    "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
+    "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
+    "summary": "GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。",
+    "source": "GIGAZINE",
+    "publishedAt": "2026-12-14T12:00:00.000Z"
+  },
+  "thread_title": "【朗報】無料公開のAIモデルが消えないようBitTorrentにアーカイブする「OpenFace」登場",
+  "matome_title": "【朗報】Hugging Faceからモデルが消されても安心？BitTorrentでオープンAIを永久保存する「OpenFace」登場 → ローカル勢「データの防空壕やんけ」",
+  "category": "朗報",
+  "tags": [
+    "OpenFace",
+    "オープンウェイト",
+    "BitTorrent",
+    "ローカルLLM"
+  ],
+  "intro": "無料公開されているオープンウェイトのAIモデルが将来消えてしまわないよう、BitTorrentネットワークに分散アーカイブするプロジェクト「OpenFace」が登場したそうです。名前からしてアレを意識していてスレが盛り上がっていました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "GIGAZINEより\n\n・GoogleやAlibabaなどが無償公開しているオープンウェイトモデルも、将来的に削除される可能性がある\n・それらをBitTorrentネットワークにアーカイブして残すプロジェクト「OpenFace」が登場\n\n名前が完全にHugging Faceへの対抗意識丸出しで草",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "Hugging Faceが単一障害点になってるの、前からみんな薄々ヤバいと思ってたしな",
+      "highlight": "blue"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": ">>2\nほんそれ\n一社依存だと方針転換とか規制とか買収で急に非公開になるリスクあるし、分散保存は普通に理にかなっとる",
+      "highlight": "none"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": "BitTorrentって本来こういう「クソデカ公開データを世界中の有志で分散配信する」ための健全な技術なんよな\nLinuxのISO配布とかもそうやし",
+      "highlight": "blue"
+    },
+    {
+      "no": 7,
+      "poster": "D",
+      "body": ">>5\nせやな、合法データの巨大ファイル配布には今でも最強プロトコルやで",
+      "highlight": "none"
+    },
+    {
+      "no": 10,
+      "poster": "E",
+      "body": "ただし最新モデル1個で数百GBあるから、シード維持する有志のNASが悲鳴上げそう",
+      "highlight": "red"
+    },
+    {
+      "no": 13,
+      "poster": "F",
+      "body": ">>10\nデータホーダー勢「出番か…？（HDD 20TB×12本を光らせながら）」",
+      "highlight": "none"
+    },
+    {
+      "no": 16,
+      "poster": "G",
+      "body": ">>13\n世界を救うのはいつも自室にサーバーラック置いてる変態なんよな",
+      "highlight": "red"
+    },
+    {
+      "no": 20,
+      "poster": "H",
+      "body": "実際、オープンウェイトモデルって「無料公開」でもライセンス条件はモデルごとにバラバラだから、再配布OKかどうかちゃんと確認して入れてるんかな",
+      "highlight": "blue"
+    },
+    {
+      "no": 23,
+      "poster": "I",
+      "body": ">>20\nそこ大事やな\nApache 2.0やMITなら再配布完全フリーだけど、独自の商用制限ライセンスだとミラー配布がグレーなケースもあるしな",
+      "highlight": "none"
+    },
+    {
+      "no": 27,
+      "poster": "J",
+      "body": "あとモデル改ざん（バックドア混入）を防ぐためのハッシュ検証の仕組みがどうなってるかも気になるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 31,
+      "poster": "C",
+      "body": ">>27\nBitTorrent自体はピースごとにハッシュ検証あるから配布中の改ざんは防げるけど、最初のトレント作った元ファイルが本物かどうかの信頼性は別途チェック要るな",
+      "highlight": "none"
+    },
+    {
+      "no": 36,
+      "poster": "K",
+      "body": "これ将来、人類の文明が一回崩壊しても地下シェルターから古い70Bモデル発掘して会話できるやつやん",
+      "highlight": "none"
+    },
+    {
+      "no": 40,
+      "poster": "L",
+      "body": ">>36\nなおその70Bモデルを動かすための電源とGPUが文明崩壊で消滅してる模様",
+      "highlight": "none"
+    },
+    {
+      "no": 45,
+      "poster": "M",
+      "body": ">>40\n手回し発電機で1トークン/日くらいなら出せるやろ（適当）",
+      "highlight": "none"
+    },
+    {
+      "no": 51,
+      "poster": "N",
+      "body": "企業の気が変わって「やっぱこのモデル非公開にします！規制対応で消します！」ってなった時に残ってるの普通にデカいわ",
+      "highlight": "none"
+    },
+    {
+      "no": 57,
+      "poster": "O",
+      "body": ">>51\n検閲なしの素のベースモデルとか、あとから価値が出るやつ多いしな\n歴史的アーカイブとしても意味あると思う",
+      "highlight": "none"
+    },
+    {
+      "no": 64,
+      "poster": "P",
+      "body": "てかHugging Faceのダウンロード帯域代って毎月いくら掛かってるんやろな\nあれ無料で使わせてもらってるの普通に奇跡みたいなもんやろ",
+      "highlight": "blue"
+    },
+    {
+      "no": 71,
+      "poster": "Q",
+      "body": ">>64\nたしかに\nみんな気軽に50GBのモデルを何個もポチポチ落としてるけど、いつかダウンロード制限や有料化が来てもおかしくないしな",
+      "highlight": "none"
+    },
+    {
+      "no": 79,
+      "poster": "R",
+      "body": ">>71\nその点P2Pなら人気モデルほどダウンロード速くなるしサーバー代も浮くし合理的やな",
+      "highlight": "none"
+    },
+    {
+      "no": 87,
+      "poster": "S",
+      "body": "日本のプロバイダでBitTorrent回すと帯域制限食らうことあるから、シード参加はちょっと慎重になるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 96,
+      "poster": "T",
+      "body": ">>87\n「1日30GB以上アップロードしたら制限します」とか未だにあるからな日本は\n巨大モデル1個アップロードしただけで即アウトで草",
+      "highlight": "none"
+    },
+    {
+      "no": 106,
+      "poster": "U",
+      "body": "「OpenFace」って名前、OpenAIとHugging Faceの合体みたいで覚えやすすぎる",
+      "highlight": "none"
+    },
+    {
+      "no": 117,
+      "poster": "V",
+      "body": ">>106\nなお中身は本家よりちゃんとオープンな模様",
+      "highlight": "red"
+    },
+    {
+      "no": 129,
+      "poster": "W",
+      "body": "古いモデルでも「2024年当時の言語感覚」とか「特定世代のクセ」が残ってるから、後から研究資料として絶対価値出るんだよな",
+      "highlight": "none"
+    },
+    {
+      "no": 143,
+      "poster": "X",
+      "body": ">>129\nインターネットアーカイブのAIモデル版やね\n誰かがやっとかないと10年後には全部リンク切れになる",
+      "highlight": "none"
+    },
+    {
+      "no": 159,
+      "poster": "Y",
+      "body": "ワイのPCにも昔落としたLlamaとかGemmaのGGUFが300GBくらい眠ってるけど、ある意味ミニOpenFaceやん",
+      "highlight": "none"
+    },
+    {
+      "no": 176,
+      "poster": "Z",
+      "body": ">>159\nただのSSDの肥やし定期",
+      "highlight": "none"
+    },
+    {
+      "no": 195,
+      "poster": "AA",
+      "body": "でもさ、人気あるモデルはシード残るけど、マイナーな8Bモデルとか結局シード0になって消えへん？",
+      "highlight": "none"
+    },
+    {
+      "no": 215,
+      "poster": "F",
+      "body": ">>195\nそこはアーカイブ団体とか有志のシードボックスが底支えする仕組みが要るな\n全部残すにはペタバイト級になるし",
+      "highlight": "none"
+    },
+    {
+      "no": 238,
+      "poster": "AB",
+      "body": "モデル配布もWeb2の中央集権からP2Pに戻るってなんか胸熱やな",
+      "highlight": "none"
+    },
+    {
+      "no": 261,
+      "poster": "AC",
+      "body": "これ日本の会社で「OpenFaceからモデル落とします！」って申請したら、BitTorrentって単語だけで情シスが卒倒しそう",
+      "highlight": "none"
+    },
+    {
+      "no": 284,
+      "poster": "AD",
+      "body": ">>261\n社内ネットワークでBitTorrent開いた瞬間セキュリティアラート鳴り響く未来が見えるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 307,
+      "poster": "B",
+      "body": "企業は素直に公式ミラー使って、個人とアーカイブ界隈がBitTorrentで守り抜くのが一番平和やな",
+      "highlight": "none"
+    },
+    {
+      "no": 329,
+      "poster": "E",
+      "body": "とりあえずワイも余ってる外付けHDD引っ張り出してシード参加してくるわ（なお2TBしかない模様）",
+      "highlight": "big"
+    }
+  ],
+  "admin_comment": "一極集中になりがちなオープンウェイトモデルの配布をBitTorrentで分散アーカイブする発想は、インターネット本来の精神を感じますね。巨大なモデルサイズをどう維持し続けるかが今後の腕の見せ所になりそうです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}
