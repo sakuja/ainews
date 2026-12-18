@@ -1,0 +1,237 @@
+{
+  "id": "20261218-d225c9",
+  "createdAt": "2026-12-18T13:38:00.000Z",
+  "news": {
+    "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
+    "url": "https://gigazine.net/news/20261218-just-the-links/",
+    "summary": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。",
+    "source": "GIGAZINE",
+    "publishedAt": "2026-12-18T12:00:00.000Z"
+  },
+  "thread_title": "【朗報】EFF、GoogleとBingの「AIによる概要」だけを消す無料OSS拡張機能「Just the Links」を公開　スマホ版もあり",
+  "matome_title": "【朗報】Google検索の「AIによる概要」だけを消す無料拡張機能「Just the Links」が登場！スマホ対応＆EFF製 → スレ民「これぞ求めてたやつ」",
+  "category": "朗報",
+  "tags": [
+    "Just the Links",
+    "EFF",
+    "AI概要",
+    "ブラウザ拡張機能"
+  ],
+  "intro": "電子フロンティア財団（EFF）が、GoogleやBingの検索結果トップに出る「AIによる概要」だけを非表示にする無料オープンソース拡張機能「Just the Links」を公開したそうです。PCだけでなくスマホ版もあるとのことで歓迎の声が相次いでいました。",
+  "posts": [
+    {
+      "no": 1,
+      "poster": "OP",
+      "body": "GIGAZINEより\n\n・GoogleとBingの検索結果トップに出る「AIによる概要（AI Overview）」だけをブロックするブラウザ拡張機能「Just the Links」が登場\n・電子フロンティア財団（EFF）製、オープンソースで無料\n・PC版だけでなくスマートフォン版もあり\n\nAIに聞きたいときはAIチャット開くから検索結果にはリンクだけ出してくれって勢にドンピシャやんけ",
+      "highlight": "none"
+    },
+    {
+      "no": 2,
+      "poster": "A",
+      "body": "EFF（電子フロンティア財団）製でオープンソースって安心感が段違いやな",
+      "highlight": "blue"
+    },
+    {
+      "no": 3,
+      "poster": "B",
+      "body": ">>2\n野良の拡張機能だと検索履歴ぜんぶ抜かれそうで怖いからな\nEFFなら信頼して入れられるわ",
+      "highlight": "none"
+    },
+    {
+      "no": 5,
+      "poster": "C",
+      "body": "「Just the Links（リンクだけでいいんだよ）」って直球すぎるネーミング草",
+      "highlight": "red"
+    },
+    {
+      "no": 7,
+      "poster": "D",
+      "body": "スマホ版もあるのデカいな！\nPCならuBlockのカスタムフィルターで消せるけど、スマホだと画面の半分以上AI概要に占領されてクソ邪魔やったんよ",
+      "highlight": "blue"
+    },
+    {
+      "no": 10,
+      "poster": "E",
+      "body": "でもさ、正直AI概要が便利なときも3割くらいはあるんだよな\n「〇〇の営業時間は？」とか「Pythonで日付フォーマット」みたいなやつ",
+      "highlight": "none"
+    },
+    {
+      "no": 13,
+      "poster": "F",
+      "body": ">>10\n便利なときもあるけど、技術ドキュメントのバージョン古い情報を自信満々に要約してくるのが地味に罠なんよな\nあと結局一次ソース読みたいからスクロールの手間が増えるだけ",
+      "highlight": "none"
+    },
+    {
+      "no": 17,
+      "poster": "G",
+      "body": ">>10\n本当はGoogle側が設定でON/OFFトグル付けてくれれば一発で終わる話なのに、絶対に消させないからこういう拡張が流行るんよな",
+      "highlight": "red"
+    },
+    {
+      "no": 21,
+      "poster": "H",
+      "body": "昔：Google検索のURLに`&udm=14`付けてAI消す\n今：EFFが公式にブロック拡張を作る\n\n広告ブロッカーと同じイタチごっこ始まってて草",
+      "highlight": "none"
+    },
+    {
+      "no": 25,
+      "poster": "I",
+      "body": "AI概要のせいで個人ブログやニュースサイトのクリック率ガタ落ちしてるから、Webの生態系守る意味でもEFFが動いたんやろな",
+      "highlight": "blue"
+    },
+    {
+      "no": 29,
+      "poster": "J",
+      "body": ">>25\nほんそれ\n元サイトに人が行かなくなったら誰も記事書かなくなって、結果的にAIも新しい情報を学習できなくなるっていう自滅ループやしな",
+      "highlight": "none"
+    },
+    {
+      "no": 34,
+      "poster": "K",
+      "body": "GoogleとBing両方対応してるの気が利いてるな\nWindowsのEdgeでうっかりBing検索したとき画面ゴチャゴチャすぎてビビるし",
+      "highlight": "none"
+    },
+    {
+      "no": 39,
+      "poster": "L",
+      "body": "でもAI概要消したところで、今度は検索結果の上位がAI生成のSEO記事だらけっていう地獄が待ってる模様",
+      "highlight": "red"
+    },
+    {
+      "no": 43,
+      "poster": "M",
+      "body": ">>39\n「いかがでしたでしょうか？」の時代から「AIが書いたっぽい丁寧な解説記事」の時代になっただけやな…",
+      "highlight": "none"
+    },
+    {
+      "no": 48,
+      "poster": "N",
+      "body": ">>43\nせめて一次情報（公式サイト・公式ドキュメント・GitHub）に最短でたどり着きたいだけなんやけどな",
+      "highlight": "none"
+    },
+    {
+      "no": 54,
+      "poster": "O",
+      "body": "検索した瞬間にAI概要がガクッと遅れて差し込まれて、押そうとしたリンクがズレて広告誤タップさせられるのほんまイライラする",
+      "highlight": "red"
+    },
+    {
+      "no": 59,
+      "poster": "P",
+      "body": ">>54\nレイアウトシフト地獄わかるわー！\nあれが消えるだけでも入れる価値100点満点や",
+      "highlight": "none"
+    },
+    {
+      "no": 66,
+      "poster": "Q",
+      "body": "スマホ版ってことはFirefox for AndroidとかSafari拡張あたりに対応してる感じか？\nChromeのスマホ版は拡張入れられんしな",
+      "highlight": "none"
+    },
+    {
+      "no": 73,
+      "poster": "R",
+      "body": ">>66\nスマホで拡張機能ガッツリ使えるFirefoxやSafari勢の大勝利やね",
+      "highlight": "none"
+    },
+    {
+      "no": 81,
+      "poster": "S",
+      "body": "Googleがクラス名とかDOM構造コロコロ変えて妨害してきそうやけど、オープンソースなら有志がすぐ対応パッチ当ててくれるやろな",
+      "highlight": "none"
+    },
+    {
+      "no": 89,
+      "poster": "T",
+      "body": "てかAI概要ってブラウザ側で非表示にしても、裏でGoogleサーバー側は毎回生成してるんかな？\nそれともクエリパラメータで最初から生成スキップさせる仕組みなんやろか",
+      "highlight": "blue"
+    },
+    {
+      "no": 97,
+      "poster": "U",
+      "body": ">>89\n生成自体をスキップできるなら地球の電力節約にもなって一石二鳥やな",
+      "highlight": "none"
+    },
+    {
+      "no": 107,
+      "poster": "V",
+      "body": "ワイはもう普段の調べ物はAIチャット直接使うから、Google開くときは「特定サイトのURL探すとき」だけなんよな\nだからマジでリンクだけでいい",
+      "highlight": "none"
+    },
+    {
+      "no": 118,
+      "poster": "W",
+      "body": ">>107\nめちゃくちゃ同意\n用途が完全に分かれたのに検索エンジン側が無理やり合体させてくるから噛み合わんのよ",
+      "highlight": "none"
+    },
+    {
+      "no": 131,
+      "poster": "X",
+      "body": "これ入れたら2010年代のシンプルで爆速なGoogle検索が帰ってくるんか？",
+      "highlight": "none"
+    },
+    {
+      "no": 146,
+      "poster": "Y",
+      "body": ">>131\nスポンサー広告とショート動画枠と関連する質問枠はまだ残ってるぞ",
+      "highlight": "none"
+    },
+    {
+      "no": 162,
+      "poster": "Z",
+      "body": ">>146\n結局全部ブロックして画面真っ白になりそうで草",
+      "highlight": "none"
+    },
+    {
+      "no": 180,
+      "poster": "AA",
+      "body": "EFFはPrivacy Badgerとかも作ってるし、ユーザーの選択権を守るツール出し続けてくれるのほんまカッコいいわ",
+      "highlight": "none"
+    },
+    {
+      "no": 201,
+      "poster": "AB",
+      "body": "AI推進派だけど「強制表示はウザい、選ぶ権利をくれ」って意見には100%賛成やわ",
+      "highlight": "blue"
+    },
+    {
+      "no": 224,
+      "poster": "AC",
+      "body": "さっそくChromeに入れてみたけど、検索結果がスッキリしすぎて逆に寂しくなったわｗ",
+      "highlight": "none"
+    },
+    {
+      "no": 249,
+      "poster": "AD",
+      "body": ">>224\n人間って不思議なもんやな",
+      "highlight": "none"
+    },
+    {
+      "no": 274,
+      "poster": "A",
+      "body": "これ広まったらGoogleもさすがに「AI概要をオフにする設定」を公式に追加せざるを得なくなるかもな",
+      "highlight": "none"
+    },
+    {
+      "no": 298,
+      "poster": "E",
+      "body": "※なお「Just the Links 使い方」でGoogle検索したら一番上にAI概要が親切に導入手順を教えてくれる模様",
+      "highlight": "big"
+    },
+    {
+      "no": 319,
+      "poster": "C",
+      "body": ">>298\n皮肉効きすぎてて草",
+      "highlight": "none"
+    },
+    {
+      "no": 337,
+      "poster": "OP",
+      "body": ">>298\nAI「私を消す手順をわかりやすくまとめました！」は切なすぎるやろ",
+      "highlight": "none"
+    }
+  ],
+  "admin_comment": "AIに要約してほしいときと、自分の目でリンクを探したいときは別物ですよね。EFF発の無料オープンソース拡張なら安心して試せそうです。",
+  "meta": {
+    "model": "antigravity"
+  }
+}
